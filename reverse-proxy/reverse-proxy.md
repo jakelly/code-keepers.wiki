@@ -2,7 +2,7 @@
 
 This is a setup guide to generate a website (website.com) that proxies to another website (anotherwebsite.com) for the purpose of changing the domain for testing purposes.
 
-![Reverse Proxy Overview](./images/reverse-proxy-overview.png)
+![Reverse Proxy Overview](./reverse-proxy/images/reverse-proxy-overview.png)
 
 This guide works through:
 
@@ -163,6 +163,6 @@ Note: Your hosts (`/private/etc/hosts`) file will need to include your new websi
 
 ### Sample Hosts file:
 
-![Sample Hosts file](./images/hosts.png)
+![Sample Hosts file](./reverse-proxy/images/hosts.png)
 
 Once everything is setup, start NGINX and test the site by navigating to it in your browser.
